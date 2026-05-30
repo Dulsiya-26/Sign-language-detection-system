@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+tensorflow
+flask
+mysql-connector-python
+pyttsx3
+requests
+pandas
+pillow
+numpy
